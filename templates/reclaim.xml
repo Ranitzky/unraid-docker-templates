@@ -7,7 +7,7 @@
   <Privileged>false</Privileged>
   <Support>https://github.com/Ranitzky/reclaim/issues</Support>
   <Project>https://github.com/Ranitzky/reclaim</Project>
-  <Overview>Self-hosted return tracker for one person. Create a return for each dropped-off parcel, keep the receipt, and follow the refund until it arrives.</Overview>
+  <Overview>Self-hosted return tracker. Create a return for each dropped-off parcel, keep the receipt, and follow the refund until it arrives.</Overview>
   <Category>Productivity: Tools:Utilities</Category>
   <WebUI>http://[IP]:[PORT:7575]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/ranitzky/unraid-docker-templates/main/templates/reclaim.xml</TemplateURL>
