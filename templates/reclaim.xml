@@ -7,14 +7,13 @@
   <Privileged>false</Privileged>
   <Support>https://github.com/Ranitzky/reclaim/issues</Support>
   <Project>https://github.com/Ranitzky/reclaim</Project>
-  <Overview>Self-hosted return tracker for one person. Create a return for each dropped-off parcel, keep the receipt, and follow the refund until it arrives.&lt;br&gt;&lt;br&gt;Before starting the container, ensure the appdata directory exists and is owned by UID/GID 99:100 (nobody:users):&lt;br&gt;mkdir -p /mnt/user/appdata/reclaim &amp;&amp; chown 99:100 /mnt/user/appdata/reclaim</Overview>
+  <Overview>Self-hosted return tracker for one person. Create a return for each dropped-off parcel, keep the receipt, and follow the refund until it arrives.</Overview>
   <Category>Productivity: Tools:Utilities</Category>
   <WebUI>http://[IP]:[PORT:7575]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/ranitzky/unraid-docker-templates/main/templates/reclaim.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/Ranitzky/reclaim/main/web/public/icon-192.png</Icon>
-  <ExtraParams>--user 99:100 --security-opt no-new-privileges:true</ExtraParams>
   <Date>2026-12-15</Date>
   <Config Name="WebUI Port" Target="7575" Default="7575" Mode="tcp" Description="Host port for the Reclaim web interface." Type="Port" Display="always" Required="false" Mask="false">7575</Config>
-  <Config Name="App Data" Target="/data" Default="/mnt/user/appdata/reclaim" Mode="rw" Description="Persistent storage for the Reclaim SQLite database and receipts. Must be writable by UID/GID 99:100 (nobody:users)." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/reclaim</Config>
+  <Config Name="App Data" Target="/data" Default="/mnt/user/appdata/reclaim" Mode="rw" Description="Persistent storage for the Reclaim SQLite database and receipts." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/reclaim</Config>
   <Config Name="Timezone" Target="TZ" Default="Europe/Berlin" Description="Initial reminder time zone (app settings take precedence after setup)." Type="Variable" Display="advanced" Required="false" Mask="false">Europe/Berlin</Config>
 </Container>
