@@ -35,7 +35,7 @@ A blazing-fast launcher that opens your favorite links in three keystrokes.
 # reclaim
 <img src="https://raw.githubusercontent.com/Ranitzky/reclaim/main/web/public/icon-192.png" alt="reclaim" width="128">
 
-Self-hosted return tracker for one person. Create a return for each dropped-off parcel, keep the receipt, and follow the refund until it arrives.
+Self-hosted return tracker. Create a return for each dropped-off parcel, keep the receipt, and follow the refund until it arrives.
 
 **Application Name:** Reclaim
 
