@@ -37,6 +37,8 @@ A blazing-fast launcher that opens your favorite links in three keystrokes.
 
 Self-hosted return tracker for one person. Create a return for each dropped-off parcel, keep the receipt, and follow the refund until it arrives.
 
+The template runs as `99:100`, matching Reclaim's Unraid Compose defaults. Prepare a writable appdata directory for a fresh installation. If an existing Reclaim container still uses the image default (`10001:10001`) with appdata owned by `99:100`, edit the container and set `--user=99:100` in **Advanced View → Extra Parameters**. For appdata owned by other IDs, set `--user=UID:GID` to match that ownership. [Reclaim's Unraid setup guide](https://github.com/Ranitzky/reclaim#unraid)
+
 **Application Name:** Reclaim
 
 **Application Site:** https://github.com/Ranitzky/reclaim
